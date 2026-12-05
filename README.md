@@ -1,19 +1,27 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/49Caliber-Labs/.github/main/assets/49caliber-hero-banner.svg" alt="49Caliber Labs, Inc. — Applied RF Telemetry & Hydrological Physics" width="100%" />
+  <img src="https://raw.githubusercontent.com/49Caliber-Labs/.github/main/assets/49caliber-hero-banner.svg" alt="49Caliber Labs, Inc. — Applied RF Telemetry & Edge Software" width="100%" />
 
   <br />
 
-  [![Organization](https://img.shields.io/badge/49Caliber_Labs,_Inc.-California_C--Corp-0b2545?style=for-the-badge&logo=github&logoColor=38bdf8)](https://github.com/49Caliber-Labs)
+  [![Portal](https://img.shields.io/badge/49Caliber_Labs,_Inc.-49caliber.com-0b2545?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://49caliber.com)
+  [![Commercial Platform](https://img.shields.io/badge/BiteWindow_Vector7-$10_Lifetime-0284c7?style=for-the-badge&logo=satellite&logoColor=white)](https://49caliber.com#releases)
   [![Open Source DTN](https://img.shields.io/badge/MeshMule--Core-MIT_Open_Source-059669?style=for-the-badge&logo=rss&logoColor=white)](https://github.com/49Caliber-Labs/MeshMule-core)
-  [![Commercial Platform](https://img.shields.io/badge/BiteWindow_Vector7-34%2C651_USGS_Waterways-0284c7?style=for-the-badge&logo=satellite&logoColor=white)](https://github.com/49Caliber-Labs/bitewindow-vector7)
-  [![RF Band](https://img.shields.io/badge/LoRa_Spectrum-868_%2F_915_MHz_ISM-d97706?style=for-the-badge)](https://github.com/49Caliber-Labs/MeshMule-core)
-  [![Sponsor](https://img.shields.io/badge/Sponsor_%26_Grants-Back_Our_Research-e11d48?style=for-the-badge&logo=githubsponsors&logoColor=white)](https://github.com/J-O-E-L-T#-github-sponsors--research-grants-why-back-my-work)
+  [![Open Source AI](https://img.shields.io/badge/ACE--10_Council-MIT_Open_Source-0d9488?style=for-the-badge)](https://github.com/49Caliber-Labs/ACE10-Architect-Council)
+  [![Open Source Sports](https://img.shields.io/badge/Umpire--Pool-MIT_Open_Source-10b981?style=for-the-badge)](https://github.com/49Caliber-Labs/Umpire-Pool)
 </div>
 
 ---
 
-## 🏛️ Corporate Structure & Dual-Division Operating Architecture
+## Corporate Structure & Operating Architecture
+
+**49Caliber Labs, Inc.** (`CA SOS #B20260491034` • Solano County, Vallejo, CA) develops commercial whole-dollar lifetime software (`$10–$20`, zero ads, free updates forever) alongside MIT-licensed open-source Sub-GHz RF telemetry protocols, AI engineering linters, and community youth-sports tools.
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/49Caliber-Labs/.github/main/assets/49caliber-architecture.svg" alt="49Caliber Labs Dual-Division Architecture" width="100%" />
+  <img src="https://raw.githubusercontent.com/49Caliber-Labs/.github/main/assets/49caliber-architecture.svg" alt="49Caliber Labs Operating Architecture" width="100%" />
 </div>
+
+### Official Links
+- **Corporate Storefront & Research Portal:** [https://49caliber.com](https://49caliber.com)
+- **Google Play & App Store Privacy Governance:** [https://49caliber.com/privacy.html](https://49caliber.com/privacy.html)
+- **Founding Leadership & Sister Infrastructure Partner:** [https://49caliber.com/team.html](https://49caliber.com/team.html) • [Orion Partner](https://49caliber.com/orion-partner.html)
+- **Contact:** [jthreet@49caliber.com](mailto:jthreet@49caliber.com)
