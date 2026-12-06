@@ -1,27 +1,61 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/49Caliber-Labs/.github/main/assets/49caliber-hero-banner.svg" alt="49Caliber Labs, Inc. — Applied RF Telemetry & Edge Software" width="100%" />
-
-  <br />
-
-  [![Portal](https://img.shields.io/badge/49Caliber_Labs,_Inc.-49caliber.com-0b2545?style=for-the-badge&logo=googlechrome&logoColor=38bdf8)](https://49caliber.com)
-  [![Commercial Platform](https://img.shields.io/badge/BiteWindow_Vector7-$10_Lifetime-0284c7?style=for-the-badge&logo=satellite&logoColor=white)](https://49caliber.com#releases)
-  [![Open Source DTN](https://img.shields.io/badge/MeshMule--Core-MIT_Open_Source-059669?style=for-the-badge&logo=rss&logoColor=white)](https://github.com/49Caliber-Labs/MeshMule-core)
-  [![Open Source AI](https://img.shields.io/badge/ACE--10_Council-MIT_Open_Source-0d9488?style=for-the-badge)](https://github.com/49Caliber-Labs/ACE10-Architect-Council)
-  [![Open Source Sports](https://img.shields.io/badge/Umpire--Pool-MIT_Open_Source-10b981?style=for-the-badge)](https://github.com/49Caliber-Labs/Umpire-Pool)
+  <img src="https://49caliber.com/assets/49caliber_logo_crosshairs_animated.svg" width="96" height="96" alt="49Caliber Labs Crosshairs Emblem" />
+  <h1>49Caliber Labs</h1>
+  <p><strong>Lifetime Field &amp; Desktop Software ($10&ndash;$20) &bull; Public-Assist 915 MHz LoRa Mesh Telemetry &bull; Free MIT Open-Source Protocols</strong></p>
+  <p>
+    <a href="https://49caliber.com"><strong>49caliber.com</strong></a> &bull;
+    <a href="https://49caliber.com#releases"><strong>Commercial Releases ($10&ndash;$20 Lifetime)</strong></a> &bull;
+    <a href="https://github.com/49Caliber-Labs/Umpire-Pool"><strong>Umpire-Pool (Free MIT)</strong></a> &bull;
+    <a href="https://github.com/49Caliber-Labs/ACE10-Architect-Council"><strong>ACE-10 (Free MIT)</strong></a> &bull;
+    <a href="https://github.com/49Caliber-Labs/MeshMule-core"><strong>MeshMule-Core (Free MIT)</strong></a>
+  </p>
 </div>
 
 ---
 
-## Corporate Structure & Operating Architecture
+### Commercial Lifetime Releases (`$10–$20` Whole-Dollar Pricing &bull; Private Source Vault &bull; Zero Ads &bull; Free Updates Forever)
 
-**49Caliber Labs, Inc.** (`CA SOS #B20260491034` • Solano County, Vallejo, CA) develops commercial whole-dollar lifetime software (`$10–$20`, zero ads, free updates forever) alongside MIT-licensed open-source Sub-GHz RF telemetry protocols, AI engineering linters, and community youth-sports tools.
+All commercial application source code and desktop/mobile release binaries are housed in **private repositories** and delivered exclusively via Stripe-verified signed fulfillment on [49caliber.com](https://49caliber.com) and Google Play:
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/49Caliber-Labs/.github/main/assets/49caliber-architecture.svg" alt="49Caliber Labs Operating Architecture" width="100%" />
-</div>
+| Product | License & Whole-Dollar Pricing | Platforms & Official Storefront Links |
+| :--- | :--- | :--- |
+| **[BiteWindow Vector7](https://49caliber.com#releases)**<br>`com.caliber49labs.bitewindow` | **$10 USD One-Time Lifetime License**<br>*(Proprietary &bull; Private Repo &bull; $0/mo Airtime)* | **v1.0.1 &bull; Android + Web/PWA**<br>7-Vector USGS hydro, NOAA tide, solunar &amp; 915 MHz LoRa marine/trail telemetry engine across 34,651 indexed waterways ([Storefront](https://49caliber.com#releases) &bull; [Privacy Policy](https://49caliber.com/bitewindow/privacy.html)) |
+| **[Branham Hills Legacy Edition NFL Pool](https://49caliber.com#nfl-pool-card)**<br>`com.caliber49labs.nflpool` &amp; `.league` | **$10 USD Standard (&le;20)** / **$20 USD League (&le;50)**<br>*(Proprietary &bull; Private Repo &bull; Invited Players Free)* | **v1.0.1 &bull; Android + Web/PWA**<br>40th Season Legacy Edition (`1986–2026`) straight-up weekly NFL Pick'em pool, automated Friday/Sunday/Tuesday dispatches, 32 team themes &amp; Elvis consensus pacer ([Storefront](https://49caliber.com#nfl-pool-card) &bull; [Privacy Policy](https://49caliber.com/nfl-pool/privacy.html)) |
+| **[The Interrogator: Biographies](https://49caliber.com/interrogator/)**<br>`com.caliber49labs.interrogator` *(Companion)* | **$10 USD One-Time Flat Desktop License**<br>*(Proprietary &bull; Private Repo &bull; Local-First Vault)* | **v1.0.0 &bull; Strictly Desktop: Windows (`.exe`) + macOS (`.app`)**<br>3-pane investigative biography &amp; memoir studio with 4 interviewer personas, Canonical Fact Bible, 1-Click Legal Pseudonym Shield, Staged Diff Guard &amp; 6&Prime;&times;9&Prime; KDP typesetter ([Storefront](https://49caliber.com/interrogator/) &bull; [Privacy](https://49caliber.com/interrogator/privacy.html)) |
+| **[The Provocateur &nbsp;Fiction](https://49caliber.com/provocateur/)**<br>`com.caliber49labs.provocateur` *(Companion)* | **$10 USD One-Time Flat Desktop License**<br>*(Proprietary &bull; Private Repo &bull; `The Theorist  Sci-Fi`)* | **v1.0.0 &bull; Strictly Desktop: Windows (`.exe`) + macOS (`.app`)**<br>3-pane novel &amp; worldbuilding studio with persistent Story Archivist, Canon &amp; Real-World Fact-Checker, Clue Continuity Ledger, POV Lock, Staged Diff Guard &amp; 6&Prime;&times;9&Prime; KDP typesetter ([Storefront](https://49caliber.com/provocateur/) &bull; [Privacy](https://49caliber.com/provocateur/privacy.html)) |
 
-### Official Links
-- **Corporate Storefront & Research Portal:** [https://49caliber.com](https://49caliber.com)
-- **Google Play & App Store Privacy Governance:** [https://49caliber.com/privacy.html](https://49caliber.com/privacy.html)
-- **Founding Leadership & Sister Infrastructure Partner:** [https://49caliber.com/team.html](https://49caliber.com/team.html) • [Orion Partner](https://49caliber.com/orion-partner.html)
-- **Contact:** [jthreet@49caliber.com](mailto:jthreet@49caliber.com)
+---
+
+### Free Open-Source Releases (`3 MIT Repositories` &bull; Zero Ads &bull; Zero Tracking)
+
+| Repository & Package ID | License | Scope & Live Links |
+| :--- | :--- | :--- |
+| **[Umpire Pool Gear Edition](https://github.com/49Caliber-Labs/Umpire-Pool)**<br>`com.caliber49labs.umpirepool` | **FREE &amp; Open-Source (MIT License)** | **v1.0.0 &bull; Web, PWA &amp; Android (&le;20 Contenders)**<br>Strictly non-monetary youth sports officiating pick'em organizer &amp; volunteer Little League umpire protective gear wishlist tracker ([Live App](https://49caliber.com/umpire-pool/) &bull; [Releases](https://github.com/49Caliber-Labs/Umpire-Pool/releases) &bull; [Privacy](https://49caliber.com/umpire-pool/privacy.html)) |
+| **[ACE-10: The Architect Council Engine](https://github.com/49Caliber-Labs/ACE10-Architect-Council)**<br>`com.caliber49labs.ace10` | **FREE &amp; Open-Source (MIT License)** | **v1.0.0 &bull; CLI, Web Studio &amp; Android**<br>10-archetype 4-Gate cognitive system prompt compiler (`GEMINI.md` / `CLAUDE.md` / `.cursorrules`), 6D vector chemistry evaluator &amp; deterministic Zero-Stub Anti-Bluffing code linter ([Releases](https://github.com/49Caliber-Labs/ACE10-Architect-Council/releases) &bull; [Privacy](https://49caliber.com/ace10/privacy.html)) |
+| **[MeshMule-Core](https://github.com/49Caliber-Labs/MeshMule-core)**<br>`com.caliber49labs.meshmule` | **FREE &amp; Open-Source (MIT License)** | **v1.1.0 &bull; 23 TypeScript Modules, PWA &amp; Android**<br>32-byte SipHash-2-4 authenticated 868/915 MHz LoRa / Meshtastic delay-tolerant citizen-science data-mule transport, 2D barometric phased-array ($\nabla P$) front solver, passive RF tomography &amp; GPS-denied canyon SAR utility ([Releases](https://github.com/49Caliber-Labs/MeshMule-core/releases) &bull; [Privacy](https://49caliber.com/meshmule/privacy.html)) |
+
+---
+
+### Public-Assist Outdoor, Park & Agricultural Foundation (Primary Track — TRL 3–4)
+**49Caliber Labs, Inc.** (Active California Corporation, Vallejo / Solano County, CA) builds zero-subscription sub-GHz wireless telemetry protocols and offline-first field and desktop software:
+
+- **Hikers, Mountain Bikers & Canyon Anglers (`$0/mo` Free Payload):** Bridges smartphones over Bluetooth Low Energy (BLE GATT) and USB-Serial OTG to enclosed commercial **915 MHz LoRa handhelds** and **solar rim repeaters** for canyon-to-ridge check-ins, offline USGS/NOAA hydro-tide forecasting, and approaching barometric squall alerts.
+- **Remote State/National Parks & Watershed Monitoring:** Low-CAPEX solar trailhead repeaters and distributed barometric phased-array ($\nabla P$) microclimate stations tracking pressure fronts, stream levels, and fuel moisture across dead-zone valleys without trenching or recurring satellite contracts.
+- **Foothill Agriculture & Working Ranches:** License-free 915 MHz sensor telemetry for vineyard frost-inversion basins, orchard soil-moisture probes, headgates, and remote pasture water troughs.
+
+---
+
+### Long-Horizon SAR & Dual-Use Tactical R&D (Secondary Track — TRL 2–3)
+Field deployments in steep river gorges, dense timber canopy, and coastal marine corridors serve as the live proving ground for our applied R&D laboratory:
+- **GPS-Denied Canyon SAR Trilateration:** Weighted nonlinear least-squares (WNLLS) 915 MHz RSSI/SNR range-ring localization fused with barometric elevation contour locking ($\pm 14\text{ ft}$) when steep canyon walls block GNSS satellites.
+- **Sub-GHz RF Link-Attenuation Tomography:** Inferring path-integrated rain-squall, thermal inversion ducting, and foliage moisture anomalies from peer-to-peer LoRa RSSI/SNR link residuals.
+- **Wildland Fire-Line Barometric Micro-Fronts:** Detecting localized pressure-gradient ($\nabla P$) wind reversals across rugged ravines.
+
+---
+
+<p align="center">
+  <strong>49Caliber Labs, Inc.</strong> &bull; Solano County, Vallejo, California &bull;
+  <a href="https://49caliber.com">49caliber.com</a> &bull;
+  <a href="https://49caliber.com/privacy.html">Privacy &amp; Telemetry Governance</a> &bull;
+  <a href="mailto:jthreet@49caliber.com">jthreet@49caliber.com</a>
+</p>
